@@ -1,0 +1,14 @@
+[Unit]
+Description=AI Security Service
+After=network.target
+
+[Service]
+User=vinay
+WorkingDirectory=/home/vinay/ai-security-system
+Environment=PATH=/home/vinay/ai-security-system/venv/bin
+ExecStart=/home/vinay/ai-security-system/venv/bin/python -m src.main
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

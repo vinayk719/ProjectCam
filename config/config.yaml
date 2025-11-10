@@ -1,0 +1,30 @@
+cameras:
+  - name: indoor_entry
+    rtsp: "rtsp://192.168.1.102:8080/h264_aac.sdp"
+    detect_zone: null
+
+detection:
+  model: "https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2"
+  confidence_threshold: 0.85
+  consecutive_seconds_for_presence: 120
+  absent_seconds_to_clear: 30
+  cooldown_seconds_after_alert: 600
+
+alerts:
+  ha:
+    base_url: "http://192.168.1.101:5000"
+    token: "LONG_LIVED_ACCESS_TOKEN"
+  twilio:
+    account_sid: "ACxxxx"
+    auth_token: "yyyy"
+    from_number: "+1TWILIONUM"
+    whatsapp_number: "+1TWILIONUM"
+    trusted_numbers:
+      - "+9192836372627"
+      - "+9192836372627"
+
+storage:
+  captures_dir: "./captured/alerts"
+
+logging:
+  detections_log: "./captured/logs/detections.log"

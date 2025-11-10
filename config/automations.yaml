@@ -1,0 +1,31 @@
+- alias: AI → Turn on light
+  trigger:
+    platform: event
+    event_type: turn_on_light
+  action:
+    - service: light.turn_on
+      target:
+        entity_id: light.outdoor
+      data:
+        brightness_pct: 80
+
+- alias: AI → Turn off light
+  trigger:
+    platform: event
+    event_type: turn_off_light
+  action:
+    - service: light.turn_off
+      target:
+        entity_id: light.outdoor
+
+- alias: AI alert notification
+  trigger:
+    platform: event
+    event_type: person_presence_started
+  action:
+    - service: notify.mobile_app_vinay_phone
+      data:
+        title: "Person detected"
+        message: "AI detected presence at {{ trigger.event.data.camera }}."
+        data:
+          image: "{{ trigger.event.data.snapshot }}"
