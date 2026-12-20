@@ -167,3 +167,96 @@
 ||pagead2.googleadservices.com^
 ||pagead2.googlesyndication.com^
 ||sponsor.ajay.app^
+
+
+
+
+
+
+
+! ==================================================
+! Xiaomi MiTV-AXSO0 - Mi TV 4A Pro / 4C Pro
+! Android TV 9 - Firmware PI.6036
+! AdGuard / uBlock Origin domain blocklist
+! ==================================================
+
+! GOOGLE ADVERTISING
+||doubleclick.net^
+||googleadservices.com^
+||googlesyndication.com^
+||googletagservices.com^
+||googletagmanager.com^
+||google-analytics.com^
+||pubads.g.doubleclick.net^
+||securepubads.g.doubleclick.net^
+||adservice.google.com^
+||pagead2.googlesyndication.com^
+||ad.doubleclick.net^
+||adclick.g.doubleclick.net^
+||static.doubleclick.net^
+||googleads.g.doubleclick.net^
+
+! XIAOMI / MIUI ADVERTISING
+||api.ad.xiaomi.com^
+||ad.mi.com^
+||globalapi.ad.xiaomi.com^
+||sdkconfig.ad.xiaomi.com^
+||tracking.miui.com^
+||tracking.intl.miui.com^
+||data.mistat.xiaomi.com^
+||log.mi.com^
+||o2o.api.xiaomi.com^
+
+! XIAOMI CONTENT / TRACKING
+||api.comm.miui.com^
+||data.mistat.india.xiaomi.com^
+||tracking.rus.miui.com^
+||resolver.msg.xiaomi.net^
+
+! GLANCE ADVERTISING
+||glance.com^
+||glance.tv^
+||glance.in^
+||glance-cdn.com^
+
+! PATCHWALL / SPONSORED CONTENT
+||mitv.tv^
+||mitv.net^
+||tv.mi.com^
+
+! ADVERTISING NETWORKS
+||adnxs.com^
+||adsrvr.org^
+||advertising.com^
+||adform.net^
+||adcolony.com^
+||applovin.com^
+||chartboost.com^
+||criteo.com^
+||criteo.net^
+||doubleverify.com^
+||inmobi.com^
+||outbrain.com^
+||pubmatic.com^
+||rubiconproject.com^
+||taboola.com^
+||vungle.com^
+||unityads.unity3d.com^
+||moatads.com^
+||serving-sys.com^
+
+! TRACKING / ANALYTICS
+||appsflyer.com^
+||branch.io^
+||mixpanel.com^
+||segment.io^
+||amplitude.com^
+||adjust.com^
+||kochava.com^
+||scorecardresearch.com^
+||quantserve.com^
+
+! ==================================================
+! END OF BLOCKLIST
+! ==================================================
+
