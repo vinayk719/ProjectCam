@@ -1,0 +1,391 @@
+! =====================================================
+! ADGUARD HOME - NETWORK-WIDE FILTER
+! ADVERTISING + TRACKING + ANALYTICS
+! =====================================================
+! =====================================================
+! IMPORTANT ADVERTISING BLOCKS
+! =====================================================
+||doubleclick.net^$important
+||doubleclick.com^$important
+||googleadservices.com^$important
+||googlesyndication.com^$important
+||googleads.com^$important
+||googletagservices.com^$important
+||adservice.google^$important
+||2mdn.net^$important
+||adnxs.com^$important
+||adnexus.net^$important
+||adsrvr.org^$important
+||adform.net^$important
+||advertising.com^$important
+||pubmatic.com^$important
+||rubiconproject.com^$important
+||openx.net^$important
+||criteo.com^$important
+||taboola.com^$important
+||outbrain.com^$important
+||amazon-adsystem.com^$important
+||unityads.unity3d.com^$important
+||applovin.com^$important
+||vungle.com^$important
+||inmobi.com^$important
+||moatads.com^$important
+||innovid.com^$important
+||fwmrm.net^$important
+||adsafeprotected.com^$important
+||flashtalking.com^$important
+||tubemogul.com^$important
+||fastclick.net^$important
+||cc-dt.com^$important
+! =====================================================
+! ORIGINAL ADVERTISING NETWORKS
+! =====================================================
+||doubleclick.net^
+||googleadservices.com^
+||googlesyndication.com^
+||adservice.google.com^
+||adnxs.com^
+||adsrvr.org^
+||adform.net^
+||advertising.com^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||criteo.com^
+||taboola.com^
+||outbrain.com^
+||amazon-adsystem.com^
+||unityads.unity3d.com^
+||applovin.com^
+||vungle.com^
+||inmobi.com^
+! =====================================================
+! GOOGLE TRACKING
+! =====================================================
+||google-analytics.com^
+||analytics.google.com^
+! =====================================================
+! ANALYTICS AND TRACKING
+! =====================================================
+||hotjar.com^
+||mixpanel.com^
+||segment.io^
+||amplitude.com^
+||heapanalytics.com^
+||fullstory.com^
+||clarity.ms^
+||branch.io^
+||appsflyer.com^
+||app-measurement.com^
+||adjust.com^
+! =====================================================
+! SOCIAL MEDIA TRACKING
+! =====================================================
+||connect.facebook.net^
+||pixel.facebook.com^
+||analytics.twitter.com^
+||ads-twitter.com^
+||ads.linkedin.com^
+||snap.licdn.com^
+||tr.snapchat.com^
+||analytics.tiktok.com^
+! =====================================================
+! MICROSOFT AND OTHER TRACKING
+! =====================================================
+||bat.bing.com^
+||ads.microsoft.com^
+||adnexus.net^
+||scorecardresearch.com^
+||quantserve.com^
+||chartbeat.com^
+! =====================================================
+! XIAOMI MI TV
+! =====================================================
+||sys.tv.india.xiaomi.com^
+! =====================================================
+! ORIGINAL GOOGLE ADS AND EXTRA RULES
+! =====================================================
+||stats.g.doubleclick.net^
+||ad.doubleclick.net^
+||static.doubleclick.net^
+||m.doubleclick.net^
+||mediavisor.doubleclick.net^
+||pagead2.googlesyndication.com^
+||weather-analytics-events.apple.com^
+! =====================================================
+! EXTRA ORIGINAL RULES
+! =====================================================
+||doubleclick.net^
+||pagead2.googlesyndication.in^
+||dai.google.com^
+||clientstream.launchdarkly.com^
+||analytics.twitter.com^
+||www.googleads.g.doubleclick.net^
+||www.adblock.turtlecute.org^
+||adbox.banner_ads.adsbox^
+||ads-api.twitter.com^
+||static.ads-twitter.com^
+||www.ad.doubleclick.net^
+||www.stats.g.doubleclick.net^
+||iptv-playback.streamready.in^
+||pubads.g.doubleclick.net^
+||ads.hotstar.com^
+||googlesyndication.com^
+||googleadservices.com^
+||ads.js^
+||pagead.js^
+||adservice.google.com.au^
+||adservice.google.com^
+||securepubads.g.doubleclick.net^
+||googleads.g.doubleclick.net^
+||www.pagead2.googlesyndication.com^
+||www.api-adservices.apple.com^
+||www.app.getsentry.com^
+||ad.doubleclick.net^
+||books-analytics-events.apple.com^
+||api-adservices.apple.com^
+||analytics-api.samsunghealthcn.com^
+||log.fc.yahoo.com^
+||udcm.yahoo.com^
+||metrika.yandex.ru^
+||appmetrica.yandex.ru^
+||log.byteoversea.com^
+||business-api.tiktok.com^
+||events.reddit.com^
+||app.getsentry.com^
+||browser.sentry-cdn.com^
+||fwtracks.freshmarketer.com^
+||freshmarketer.com^
+||mediavisor.doubleclick.net^
+||m.doubleclick.net^
+||static.doubleclick.net^
+||stats.g.doubleclick.net^
+||stats.wp.com^
+||realtime.luckyorange.com^
+||cdn.luckyorange.com^
+||w1.luckyorange.com^
+||upload.luckyorange.net^
+||cs.luckyorange.net^
+||settings.luckyorange.net^
+||notify.bugsnag.com^
+||sessions.bugsnag.com^
+||api.bugsnag.com^
+||app.bugsnag.com^
+||log.pinterest.com^
+||ads-api.tiktok.com^
+||analytics.tiktok.com^
+||ads-sg.tiktok.com^
+||analytics-sg.tiktok.com^
+||afs.googlesyndication.com^
+||pagead2.googleadservices.com^
+! =||sponsor.ajay.app^
+! =====================================================
+! CORE GOOGLE AD DOMAINS
+! =====================================================
+||2mdn.net^
+||doubleclick.net^
+||doubleclick.com^
+||googlesyndication.com^
+||googletagservices.com^
+||googleadservices.com^
+||googleads.com^
+! =====================================================
+! DOUBLECLICK SUBDOMAINS
+! =====================================================
+||ad.doubleclick.net^
+||ad-emea.doubleclick.net^
+||ad-g.doubleclick.net^
+||ads.doubleclick.net^
+||adclick.g.doubleclick.net^
+||creatives.doubleclick.net^
+||fls.doubleclick.net^
+||g.doubleclick.net^
+||googleads.g.doubleclick.net^
+||googleads2.g.doubleclick.net^
+||googleads4.g.doubleclick.net^
+||pubads.g.doubleclick.net^
+||securepubads.g.doubleclick.net^
+||stats.g.doubleclick.net^
+||static.doubleclick.net^
+||pagead.l.doubleclick.net^
+||dart.l.doubleclick.net^
+||partnerad.l.doubleclick.net^
+||m.doubleclick.net^
+||s0.doubleclick.net^
+||accounts.doubleclick.net^
+||dfp.doubleclick.net^
+||mediavisor.doubleclick.net^
+||iv.doubleclick.net^
+! =====================================================
+! GOOGLE SYNDICATION SUBDOMAINS
+! =====================================================
+||pagead.googlesyndication.com^$important
+||pagead1.googlesyndication.com^$important
+||pagead2.googlesyndication.com^$important
+||tpc.googlesyndication.com^$important
+||ade.googlesyndication.com^$important
+||c.googlesyndication.com^$important
+||safeframe.googlesyndication.com^$important
+||afs.googlesyndication.com^$important
+! =====================================================
+! 2MDN SUBDOMAINS
+! =====================================================
+||s0.2mdn.net^
+||s1.2mdn.net^
+||s2.2mdn.net^
+||m.2mdn.net^
+||m1.2mdn.net^
+||static.2mdn.net^
+||gcdn.2mdn.net^
+||affiliate.2mdn.net^
+! =====================================================
+! YOUTUBE AD-SPECIFIC HOSTNAMES
+! =====================================================
+!==||sponsor.ajay.app^
+||ad.youtube.com^$important
+||ads.youtube.com^$important
+||redirector.googlevideo.com^$important
+||googleads.g.doubleclick.net^$important
+||redirector.googlevideo.com^$important
+! =====================================================
+! GOOGLE AD SERVICES
+! =====================================================
+||pagead2.googleadservices.com^$important
+||partner.googleadservices.com^$important
+||adservice.google^$important
+||afs.googleadservices.com^$important
+! =====================================================
+! MOAT ADS TRACKING
+! =====================================================
+||moatads.com^
+||yt.moatads.com^
+||yts.moatads.com^
+||pixel.moatads.com^
+! =====================================================
+! INNOVID AD TRACKING
+! =====================================================
+||innovid.com^
+||dts.innovid.com^
+||s.innovid.com^
+! =====================================================
+! FREEWHEEL AD TRACKING
+! =====================================================
+||fwmrm.net^
+||v.fwmrm.net^
+! =====================================================
+! ADFORM
+! =====================================================
+||adform.net^
+||files.adform.net^
+! =====================================================
+! ADSAFE PROTECTED
+! =====================================================
+||adsafeprotected.com^
+||pixel.adsafeprotected.com^
+! =====================================================
+! FASTCLICK
+! =====================================================
+||fastclick.net^
+||cdn.fastclick.net^
+||media.fastclick.net^
+! =====================================================
+! TUBEMOGUL
+! =====================================================
+||tubemogul.com^
+||rtd.tubemogul.com^
+! =====================================================
+! CC-DT CREATIVE
+! =====================================================
+||cc-dt.com^
+||creative.cc-dt.com^
+! =====================================================
+! FLASHTALKING
+! =====================================================
+||flashtalking.com^
+! =====================================================
+! REGIONAL DOUBLECLICK VARIANTS
+! =====================================================
+||doubleclick.de^
+||doubleclick-cn.net^
+||doubleclick.host^
+||doubleclick.ne.jp^
+||doubleclickads.net^
+||doubleclickbygoogle.com^
+||doubleclicksearch.com^
+||googlesyndication-cn.com^
+||tpc.googlesyndication-cn.com^
+||googletagservices-cn.com^
+||googleadservices-cn.com^
+||googleadsserving.cn^
+||2mdn-cn.net^
+||2mdnsys.com^
+||tpc.googlesyndication.net^$important
+! =====================================================
+! ADDITIONAL TRACKING AND AFFILIATE DOMAINS
+! =====================================================
+||cdn.taboola.com^
+||api.taboola.com^
+||tags.crwdcntrl.net^
+||app.appsflyer.com^
+||app.adjust.com^
+||vk.com/rtrg^
+||cookiebot.com^
+||app.usercentrics.eu^
+||prf.hn^
+||go.redirectingat.com^
+||click.mailchimp.com^
+! =====================================================
+! IMPORTANT ADDITIONAL ADVERTISING RULES
+! =====================================================
+||cdn.taboola.com^$important
+||api.taboola.com^$important
+||tags.crwdcntrl.net^$important
+||app.appsflyer.com^$important
+||app.adjust.com^$important
+||cmp.inmobi.com^$important
+||www.awin1.com^$important
+||go.redirectingat.com^$important
+! =====================================================
+! ORIGINAL CLIENT-SPECIFIC RULES
+! =====================================================
+||cdn.taboola.com^$client=192.168.1.4
+||api.taboola.com^$client=192.168.1.4
+||id.vk.com^$client=192.168.1.4
+! =====================================================
+! ORIGINAL ADDITIONAL IMPORTANT RULES
+! =====================================================
+||pagead.l.doubleclick.net^$important
+! =====================================================
+! ORIGINAL REMAINING RULES
+! =====================================================
+||cmp.inmobi.com^
+||cmp.osano.com^
+||www.awin1.com^
+||vk.com^$important
+||cmp.osano.com^$important
+||www.awin1.com^$important
+||go.redirectingat.com^$important
+@@||sponsor.ajay.app^$important
+! === unblock
+@@||facebook.com^
+@@||www.facebook.com^
+@@||m.facebook.com^
+@@||fb.com^
+@@||fb.watch^
+@@||fbcdn.net^
+@@||fbsbx.com^
+@@||facebook.net^
+@@||messenger.com^
+@@||m.me^
+@@||connect.facebook.net^
+@@||graph.facebook.com^
+@@||gateway.facebook.com^
+@@||static.xx.fbcdn.net^
+@@||scontent.xx.fbcdn.net^
+@@||external.xx.fbcdn.net^
+@@||instagram.com^
+@@||cdninstagram.com^
+@@||threads.net^
+@@||meta.com^
+@@||meta.ai^
+@@||sonic.fdp.api.flipkart.com^$important
