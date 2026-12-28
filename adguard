@@ -18,9 +18,27 @@
 ||applovin.com^
 ||vungle.com^
 ||inmobi.com^
+||adcolony.com^
+||chartboost.com^
+||criteo.net^
+||doubleverify.com^
+||moatads.com^
+||serving-sys.com^
+||tremorhub.com^
+||springserve.com^
+||spotxchange.com^
+||spotx.tv^
+||fwmrm.net^
+||innovid.com^
+||smartadserver.com^
+||dv.tech^
+||adsafeprotected.com^
+||imrworldwide.com^
+
 ! ===== GOOGLE TRACKING =====
 ||google-analytics.com^
 ||analytics.google.com^
+
 ! ===== ANALYTICS AND TRACKING =====
 ||hotjar.com^
 ||mixpanel.com^
@@ -33,79 +51,7 @@
 ||appsflyer.com^
 ||app-measurement.com^
 ||adjust.com^
-! ===== SOCIAL MEDIA TRACKING =====
-||connect.facebook.net^
-||pixel.facebook.com^
-||analytics.twitter.com^
-||ads-twitter.com^
-||ads.linkedin.com^
-||snap.licdn.com^
-||tr.snapchat.com^
-||analytics.tiktok.com^
-! ===== MICROSOFT AND OTHER TRACKING =====
-||bat.bing.com^
-||ads.microsoft.com^
-||adnexus.net^
-||scorecardresearch.com^
-||quantserve.com^
-||chartbeat.com^
-! ===== XIAOMI MI TV =====
-||sys.tv.india.xiaomi.com^
-! ===== some kind of google ads =====
-||stats.g.doubleclick.net^
-||ad.doubleclick.net^
-||static.doubleclick.net^
-||m.doubleclick.net^
-||mediavisor.doubleclick.net^
-||pagead2.googlesyndication.com^
-||weather-analytics-events.apple.com^
-! ===== extra things =====
-||doubleclick.net^
-||pagead2.googlesyndication.in^
-||dai.google.com^
-||clientstream.launchdarkly.com^
-||analytics.twitter.com^
-||www.googleads.g.doubleclick.net^
-||www.adblock.turtlecute.org^
-||adbox.banner_ads.adsbox^
-||ads-api.twitter.com^
-||static.ads-twitter.com^
-||www.ad.doubleclick.net^
-||www.stats.g.doubleclick.net^
-||iptv-playback.streamready.in^
-||pubads.g.doubleclick.net^
-||ads.hotstar.com^
-||googlesyndication.com^
-||googleadservices.com^
-||ads.js^
-||pagead.js^
-||adservice.google.com.au^
-||adservice.google.com^
-||securepubads.g.doubleclick.net^
-||googleads.g.doubleclick.net^
-||www.pagead2.googlesyndication.com^
-||www.api-adservices.apple.com^
-||www.app.getsentry.com^
-||ad.doubleclick.net^
-||books-analytics-events.apple.com^
-||api-adservices.apple.com^
-||analytics-api.samsunghealthcn.com^
-||log.fc.yahoo.com^
-||udcm.yahoo.com^
-||metrika.yandex.ru^
-||appmetrica.yandex.ru^
-||log.byteoversea.com^
-||business-api.tiktok.com^
-||events.reddit.com^
-||app.getsentry.com^
-||browser.sentry-cdn.com^
-||fwtracks.freshmarketer.com^
-||freshmarketer.com^
-||mediavisor.doubleclick.net^
-||m.doubleclick.net^
-||static.doubleclick.net^
-||stats.g.doubleclick.net^
-
+||kochava.com^
 ||stats.wp.com^
 ||realtime.luckyorange.com^
 ||cdn.luckyorange.com^
@@ -117,36 +63,107 @@
 ||sessions.bugsnag.com^
 ||api.bugsnag.com^
 ||app.bugsnag.com^
+||app.getsentry.com^
+||browser.sentry-cdn.com^
+||fwtracks.freshmarketer.com^
+||freshmarketer.com^
+
+! ===== SOCIAL MEDIA TRACKING =====
+||connect.facebook.net^
+||pixel.facebook.com^
+||analytics.twitter.com^
+||ads-twitter.com^
+||tr.snapchat.com^
+||analytics.tiktok.com^
 ||log.pinterest.com^
 ||ads-api.tiktok.com^
-||analytics.tiktok.com^
 ||ads-sg.tiktok.com^
 ||analytics-sg.tiktok.com^
+||business-api.tiktok.com^
+||events.reddit.com^
 
+! ===== MICROSOFT AND OTHER TRACKING =====
+||bat.bing.com^
+||ads.microsoft.com^
+||adnexus.net^
+||scorecardresearch.com^
+||quantserve.com^
+||quantcast.com^
+||chartbeat.com^
+||tags.crwdcntrl.net^
+
+! ===== XIAOMI MI TV / MIUI =====
+||sys.tv.india.xiaomi.com^
+||api.ad.xiaomi.com^
+||ad.mi.com^
+||globalapi.ad.xiaomi.com^
+||sdkconfig.ad.xiaomi.com^
+||tracking.miui.com^
+||tracking.intl.miui.com^
+||data.mistat.xiaomi.com^
+||log.mi.com^
+||o2o.api.xiaomi.com^
+||api.comm.miui.com^
+||data.mistat.india.xiaomi.com^
+||tracking.rus.miui.com^
+||resolver.msg.xiaomi.net^
+
+! ===== GLANCE ADVERTISING =====
+||glance.com^
+||glance.tv^
+||glance.in^
+||glance-cdn.com^
+
+! ===== PATCHWALL / SPONSORED CONTENT =====
+||mitv.tv^
+||mitv.net^
+||tv.mi.com^
+
+! ===== GOOGLE AD SERVERS =====
+||googletagservices.com^
+||pubads.g.doubleclick.net^
+||securepubads.g.doubleclick.net^
+||pagead2.googlesyndication.com^
+||ad.doubleclick.net^
+||adclick.g.doubleclick.net^
+||static.doubleclick.net^
+||googleads.g.doubleclick.net^
+||stats.g.doubleclick.net^
+||m.doubleclick.net^
+||mediavisor.doubleclick.net^
+||www.googleads.g.doubleclick.net^
+||www.ad.doubleclick.net^
+||www.stats.g.doubleclick.net^
+||www.pagead2.googlesyndication.com^
+||pagead2.googleadservices.com^
+||afs.googlesyndication.com^
+||pagead2.googlesyndication.in^
+||dai.google.com^
+
+! ===== APPLE / SAMSUNG / YAHOO / YANDEX TRACKING =====
+||weather-analytics-events.apple.com^
+||www.api-adservices.apple.com^
+||api-adservices.apple.com^
+||books-analytics-events.apple.com^
+||analytics-api.samsunghealthcn.com^
+||log.fc.yahoo.com^
+||udcm.yahoo.com^
+||metrika.yandex.ru^
+||appmetrica.yandex.ru^
+
+! ===== OTHER TRACKING / AD SERVICES =====
+||log.byteoversea.com^
+||clientstream.launchdarkly.com^
+||www.adblock.turtlecute.org^
+||iptv-playback.streamready.in^
+||ads.hotstar.com^
+||bnc.lt^
+||widgets.pinterest.com^
+||ngfts.lge.com^
 ||cdn.taboola.com^
 ||api.taboola.com^
-||s.youtube.com^
-||redirector.googlevideo.com^
-||quantcast.com^
-||tags.crwdcntrl.net^
 ||app.appsflyer.com^
 ||app.adjust.com^
-||bnc.lt^
-||i.instagram.com^
-||widgets.pinterest.com^
-||vk.com/rtrg^
-||ngfts.lge.com^
-||cdn.cookielaw.org^
-||privacyportal.onetrust.com^
-||consent.cookiebot.com^
-||consentcdn.cookiebot.com^
-||cookiebot.com^
-||consent.trustarc.com^
-||sdk.privacy-center.org^
-||cdn.privacy-mgmt.com^
-||app.usercentrics.eu^
-||cmp.inmobi.com^
-||cmp.osano.com^
 ||www.anrdoezrs.net^
 ||www.dpbolvw.net^
 ||shareasale.com^
@@ -158,156 +175,34 @@
 ||go.redirectingat.com^
 ||redirect.viglink.com^
 ||click.mailchimp.com^
-||widget.intercom.io^
 ||cdn.onesignal.com^
 ||api.onesignal.com^
 ||customer.io^
 ||ssl.p.jwpcdn.com^
-||afs.googlesyndication.com^
-||pagead2.googleadservices.com^
-||pagead2.googlesyndication.com^
 ||sponsor.ajay.app^
 
+! ===== PRIVACY / CONSENT SERVICES =====
+||cdn.cookielaw.org^
+||privacyportal.onetrust.com^
+||consent.cookiebot.com^
+||consentcdn.cookiebot.com^
+||cookiebot.com^
+||consent.trustarc.com^
+||sdk.privacy-center.org^
+||cdn.privacy-mgmt.com^
+||app.usercentrics.eu^
+||cmp.inmobi.com^
+||cmp.osano.com^
 
-! ==================================================
-! Xiaomi MiTV-AXSO0 - Mi TV 4A Pro / 4C Pro
-! Android TV 9 - Firmware PI.6036
-! AdGuard / uBlock Origin domain blocklist
-! ==================================================
-
-! GOOGLE ADVERTISING
-||doubleclick.net^
-||googleadservices.com^
-||googlesyndication.com^
-||googletagservices.com^
-||googletagmanager.com^
-||google-analytics.com^
-||pubads.g.doubleclick.net^
-||securepubads.g.doubleclick.net^
-||adservice.google.com^
-||pagead2.googlesyndication.com^
-||ad.doubleclick.net^
-||adclick.g.doubleclick.net^
-||static.doubleclick.net^
-||googleads.g.doubleclick.net^
-
-! XIAOMI / MIUI ADVERTISING
-||api.ad.xiaomi.com^
-||ad.mi.com^
-||globalapi.ad.xiaomi.com^
-||sdkconfig.ad.xiaomi.com^
-||tracking.miui.com^
-||tracking.intl.miui.com^
-||data.mistat.xiaomi.com^
-||log.mi.com^
-||o2o.api.xiaomi.com^
-
-! XIAOMI CONTENT / TRACKING
-||api.comm.miui.com^
-||data.mistat.india.xiaomi.com^
-||tracking.rus.miui.com^
-||resolver.msg.xiaomi.net^
-
-! GLANCE ADVERTISING
-||glance.com^
-||glance.tv^
-||glance.in^
-||glance-cdn.com^
-
-! PATCHWALL / SPONSORED CONTENT
-||mitv.tv^
-||mitv.net^
-||tv.mi.com^
-
-! ADVERTISING NETWORKS
-||adnxs.com^
-||adsrvr.org^
-||advertising.com^
-||adform.net^
-||adcolony.com^
-||applovin.com^
-||chartboost.com^
-||criteo.com^
-||criteo.net^
-||doubleverify.com^
-||inmobi.com^
-||outbrain.com^
-||pubmatic.com^
-||rubiconproject.com^
-||taboola.com^
-||vungle.com^
-||unityads.unity3d.com^
-||moatads.com^
-||serving-sys.com^
-
-! TRACKING / ANALYTICS
-||appsflyer.com^
-||branch.io^
-||mixpanel.com^
-||segment.io^
-||amplitude.com^
-||adjust.com^
-||kochava.com^
-||scorecardresearch.com^
-||quantserve.com^
-
-
-! Title: OTT Ad Blocklist (India) for AdGuard Home
-! Description: Ad and tracker domains seen in or used by streaming apps
-! Expires: 7 days
-! Last updated: 2026-12-21
-!
-! DNS blocking cannot remove ads served from the same host as the video.
-
-! ----- JioHotstar -----
-! Matches any hostname containing "hesads"
-/hesads/
-
-! ----- Amazon Prime Video (mid-roll ads, when served from these hosts) -----
-/vod-dash-pv/
-||amazon-adsystem.com^
-
-! ----- Google ad stack (used by many OTT apps) -----
-||doubleclick.net^
-||googlesyndication.com^
-||googleadservices.com^
-||googletagservices.com^
-||adservice.google.com^
-||app-measurement.com^
-
-! ----- Video ad exchanges and ad servers -----
-||tremorhub.com^
-||adsrvr.org^
-||springserve.com^
-||spotxchange.com^
-||spotx.tv^
-||fwmrm.net^
-||innovid.com^
-||adnxs.com^
-||pubmatic.com^
-||rubiconproject.com^
-||openx.net^
-||smartadserver.com^
-||criteo.com^
-||taboola.com^
-||inmobi.com^
-||applovin.com^
-||unityads.unity3d.com^
-||vungle.com^
-
-! ----- Ad measurement and tracking -----
-||doubleverify.com^
-||dv.tech^
-||adsafeprotected.com^
-||moatads.com^
-||scorecardresearch.com^
-||imrworldwide.com^
-
-! ----- Keep ZEE5 working -----
-! ZEE5 player can hang if this is blocked
+! ===== ZEE5 COMPATIBILITY =====
 @@||imasdk.googleapis.com^
 
-! ==================================================
-! END OF BLOCKLIST
-! ==================================================
+! ===== LINKEDIN ALLOWLIST =====
+@@||linkedin.com^
+@@||licdn.com^
+@@||linkedin-ei.com^
+@@||lnkd.in^
 
+! ==================================================
+! END OF CLEANED BLOCKLIST
+! ==================================================
