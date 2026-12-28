@@ -124,6 +124,25 @@
 ||www.awin1.com^$important
 ||vk.com^$important
 ||sys.tv.india.xiaomi.com^
+! --- Added later ---
+||ironsource.mobi^
+||quantcast.com^
+||bnc.lt^
+||widgets.pinterest.com^
+||ngfts.lge.com^
+||cdn.cookielaw.org^
+||consent.trustarc.com^
+||cdn.privacy-mgmt.com^
+||redirect.viglink.com^
+||widget.intercom.io^
+||an.facebook.com^$important
+||tr.facebook.com^$important
+! --- May break apps: delete the line if it does ---
+||s.youtube.com^$important
+||graph.facebook.com^$important
+||graph.instagram.com^$important
+||i.instagram.com^$important
+||ssl.p.jwpcdn.com^$important
 ! --- Allowed ---
 @@||facebook.com^
 @@||fb.com^
@@ -144,4 +163,3 @@
 @@||lnkd.in^
 @@||sponsor.ajay.app^$important
 @@||sonic.fdp.api.flipkart.com^$important
- 
