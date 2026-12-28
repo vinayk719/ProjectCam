@@ -85,8 +85,6 @@
 ||pixel.facebook.com^
 ||analytics.twitter.com^
 ||ads-twitter.com^
-||ads.linkedin.com^
-||snap.licdn.com^
 ||tr.snapchat.com^
 ||analytics.tiktok.com^
 ! =====================================================
@@ -401,15 +399,9 @@
 @@||meta.com^
 @@||meta.ai^
 @@||sonic.fdp.api.flipkart.com^$important
+
+! ===== LINKEDIN ALLOWLIST =====
 @@||linkedin.com^
-@@||www.linkedin.com^
 @@||licdn.com^
 @@||linkedin-ei.com^
-@@||linkedin.cn^
 @@||lnkd.in^
-@@||media.licdn.com^
-@@||static.licdn.com^
-@@||platform.linkedin.com^
-@@||px.ads.linkedin.com^
-@@||snap.licdn.com^
-@@||s.c.lnkd.licdn.com^
