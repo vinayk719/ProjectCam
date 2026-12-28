@@ -115,6 +115,18 @@
 ! =====================================================
 ! EXTRA ORIGINAL RULES
 ! =====================================================
+||aax.amazon-adsystem.com^
+||z-na.amazon-adsystem.com^
+||fls-na.amazon.com^
+||s.amazon-adsystem.com^
+||c.amazon-adsystem.com^
+||mads.amazon-adsystem.com^
+||ads.primevideo.com^
+||device-metrics-us.amazon.com^
+||fls-eu.amazon.com^
+||rcm-eu.amazon-adsystem.com^
+||amazon-adsystem.com^
+||adsdelivery.amazon.com^
 ||doubleclick.net^
 ||pagead2.googlesyndication.in^
 ||dai.google.com^
@@ -389,3 +401,15 @@
 @@||meta.com^
 @@||meta.ai^
 @@||sonic.fdp.api.flipkart.com^$important
+@@||linkedin.com^
+@@||www.linkedin.com^
+@@||licdn.com^
+@@||linkedin-ei.com^
+@@||linkedin.cn^
+@@||lnkd.in^
+@@||media.licdn.com^
+@@||static.licdn.com^
+@@||platform.linkedin.com^
+@@||px.ads.linkedin.com^
+@@||snap.licdn.com^
+@@||s.c.lnkd.licdn.com^
