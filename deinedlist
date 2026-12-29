@@ -1,4 +1,6 @@
-! AdGuard Home custom rules - cleaned 2026-12-28
+
+! AdGuard Home custom rules - updated 2026-12-29
+
 ! --- Advertising ---
 ||doubleclick.net^$important
 ||doubleclick.com^$important
@@ -60,6 +62,7 @@
 ||ads-sg.tiktok.com^
 ||business-api.tiktok.com^
 ||ads.microsoft.com^
+
 ! --- Tracking and analytics ---
 ||google-analytics.com^
 ||analytics.google.com^
@@ -112,6 +115,7 @@
 ||app.bugsnag.com^
 ||log.pinterest.com^
 ||iptv-playback.streamready.in^
+
 ! --- Remove these first if something breaks ---
 ||dai.google.com^
 ||clientstream.launchdarkly.com^
@@ -124,6 +128,7 @@
 ||www.awin1.com^$important
 ||vk.com^$important
 ||sys.tv.india.xiaomi.com^
+
 ! --- Added later ---
 ||ironsource.mobi^
 ||quantcast.com^
@@ -135,31 +140,83 @@
 ||cdn.privacy-mgmt.com^
 ||redirect.viglink.com^
 ||widget.intercom.io^
-||an.facebook.com^$important
-||tr.facebook.com^$important
+
 ! --- May break apps: delete the line if it does ---
 ||s.youtube.com^$important
-||graph.facebook.com^$important
-||graph.instagram.com^$important
-||i.instagram.com^$important
 ||ssl.p.jwpcdn.com^$important
-! --- Allowed ---
-@@||facebook.com^
-@@||fb.com^
-@@||fb.watch^
-@@||fbcdn.net^
-@@||fbsbx.com^
-@@||facebook.net^
-@@||messenger.com^
-@@||m.me^
-@@||instagram.com^
-@@||cdninstagram.com^
-@@||threads.net^
-@@||meta.com^
-@@||meta.ai^
+
+! --- Listed by name as requested ---
+||pagead2.googlesyndication.com^$important
+||googleads.g.doubleclick.net^$important
+||googleads4.g.doubleclick.net^$important
+||ad.doubleclick.net^$important
+||adclick.g.doubleclick.net^$important
+||cm.g.doubleclick.net^$important
+||stats.g.doubleclick.net^$important
+||static.doubleclick.net^$important
+||m.doubleclick.net^$important
+||mediavisor.doubleclick.net^$important
+||pubads.g.doubleclick.net^$important
+||securepubads.g.doubleclick.net^$important
+||pagead.l.doubleclick.net^$important
+
+! --- Added: consent, affiliate, notifications ---
+||privacyportal.onetrust.com^$important
+||sdk.privacy-center.org^$important
+||anrdoezrs.net^$important
+||dpbolvw.net^$important
+||shareasale.com^$important
+||click.linksynergy.com^$important
+||zenaps.com^$important
+||cdn.onesignal.com^$important
+||api.onesignal.com^$important
+||customer.io^$important
+
+! ==========================================
+! --- Allowed: Facebook / Instagram / Meta ---
+! ==========================================
+
+! Facebook
+@@||facebook.com^$important
+@@||fb.com^$important
+@@||fb.watch^$important
+@@||fbcdn.net^$important
+@@||fbsbx.com^$important
+@@||facebook.net^$important
+@@||fbstatic.com^$important
+
+! Facebook APIs
+@@||graph.facebook.com^$important
+@@||an.facebook.com^$important
+@@||tr.facebook.com^$important
+@@||edge-mqtt.facebook.com^$important
+@@||mqtt-mini.facebook.com^$important
+
+! Messenger
+@@||messenger.com^$important
+@@||m.me^$important
+
+! Instagram
+@@||instagram.com^$important
+@@||cdninstagram.com^$important
+@@||instagram.net^$important
+@@||graph.instagram.com^$important
+@@||i.instagram.com^$important
+@@||api.instagram.com^$important
+
+! Threads
+@@||threads.net^$important
+
+! Meta
+@@||meta.com^$important
+@@||meta.ai^$important
+
+! LinkedIn
 @@||linkedin.com^
 @@||licdn.com^
 @@||linkedin-ei.com^
 @@||lnkd.in^
+
+! Other allowed services
 @@||sponsor.ajay.app^$important
 @@||sonic.fdp.api.flipkart.com^$important
