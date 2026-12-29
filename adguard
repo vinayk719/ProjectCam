@@ -137,8 +137,7 @@
 ||widget.intercom.io^
 ! --- May break apps: delete the line if it does ---
 ||s.youtube.com^$important
-||graph.instagram.com^$important
-||i.instagram.com^$important
+
 ||ssl.p.jwpcdn.com^$important
 ! --- Listed by name as requested ---
 ||pagead2.googlesyndication.com^$important
@@ -182,7 +181,8 @@
 @@||linkedin.com^
 @@||licdn.com^
 @@||linkedin-ei.com^
+@@||graph.instagram.com^$important
 @@||lnkd.in^
 @@||sponsor.ajay.app^$important
-@@||sonic.fdp.api.flipkart.com^$important
- 
+@@||sonic.fdp.api.flipkart.com^
+@@||i.instagram.com^
